@@ -1,4 +1,0 @@
-# Copy this file to inventory.ini on the control node and put the web server's PRIVATE IP below.
-# Do not commit the real inventory.ini.
-[webservers]
-web1 ansible_host=<WEB_SERVER_PRIVATE_IP> ansible_ssh_private_key_file=~/.ssh/<KEY_FILE>.pem
