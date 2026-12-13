@@ -1,5 +1,0 @@
----
-# Create the real file on the control node with:   ansible-vault create group_vars/webservers/vault.yml
-# and put these two lines inside (use your own long random values):
-vault_secret_key: "<long-random-string>"
-vault_admin_password: "<strong-admin-password>"
