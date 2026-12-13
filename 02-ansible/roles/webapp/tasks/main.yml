@@ -17,8 +17,8 @@
     name: "{{ app_user }}"
     system: true
     shell: /usr/sbin/nologin
-    home: "{{ app_dir }}"
-    create_home: false
+    home: "/home/{{ app_user }}"
+    create_home: true
 
 - name: Create the application directory
   ansible.builtin.file:
